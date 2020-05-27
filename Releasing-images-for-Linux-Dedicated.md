@@ -1,8 +1,6 @@
-# Releasing Images for Linux Dedicated
+**1.** Go to [Azure Functions Host's](https://github.com/Azure/azure-functions-host) [release page](https://github.com/Azure/azure-functions-host/releases) and note down the versions of the host release. Both v2.x.y and v3.a.b.
 
-1. Go to [Azure Functions Host's](https://github.com/Azure/azure-functions-host) [release page](https://github.com/Azure/azure-functions-host/releases) and note down the versions of the host release. Both v2.x.y and v3.a.b.
-
-2. Head to [Azure Functions Docker](https://github.com/Azure/azure-functions-docker) and check the versions of the Host for v2 and v3 to see the current versions deployed. If the versions are not updated, create a PR to update the version.
+**2.** Head to [Azure Functions Docker](https://github.com/Azure/azure-functions-docker) and check the versions of the Host for v2 and v3 to see the current versions deployed. If the versions are not updated, create a PR to update the version.
 
 See the `HOST_VERSION` properties in the following files to verify the version.
 
@@ -45,7 +43,7 @@ host/2.0/stretch/amd64/python/python37/python37.Dockerfile
 
 Example PRs for updating the `HOST_VERSION` are, for v2 - [247](https://github.com/Azure/azure-functions-docker/pull/247) and for v3 - [248](https://github.com/Azure/azure-functions-docker/pull/248).
 
-3. Once the versions have are validated, create two tags - one for v2 and one for v3 in the [Azure Functions Docker](https://github.com/Azure/azure-functions-docker) repo, on master.
+**3.** Once the versions have are validated, create two tags - one for v2 and one for v3 in the [Azure Functions Docker](https://github.com/Azure/azure-functions-docker) repo, on master.
 
 You can go to the [release page](https://github.com/Azure/azure-functions-docker/releases) and [_Draft a new release_](https://github.com/Azure/azure-functions-docker/releases/new), with the tag and release title as v2.x.y, for v2 and v3.a.b for v3.
 
@@ -58,7 +56,7 @@ v2 [java|python|dotnet|node|powershell]
 
 The branch/tag name is `refs/tags/3.a.b`.
 
-4. After the build completes, then run `v3 publish` and `v2 publish` pipelines. Set the `PrivateVersion` and `TargetVersion` option to be the version AzFunc Host's version, being released by that pipeline.
+**4.** After the build completes, then run `v3 publish` and `v2 publish` pipelines. Set the `PrivateVersion` and `TargetVersion` option to be the version AzFunc Host's version, being released by that pipeline.
 
 In our case, for pipeline `v3 publish`
 
