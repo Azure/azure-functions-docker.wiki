@@ -48,12 +48,12 @@ host/2.0/stretch/amd64/python/python37/python37.Dockerfile
 
 * You can go to the [release page](https://github.com/Azure/azure-functions-docker/releases) and [_Draft a new release_](https://github.com/Azure/azure-functions-docker/releases/new), with the tag and release title as v2.x.y, for v2 and v3.a.b for v3. This will automatically create new tags for your release and kick-off the deployment pipeline to generate the container image, published to a private image repository.
 
-* **Important Note**: If the above pipeline doesn't work as expected, Go into [pipeline](https://azure-functions.visualstudio.com/azure-functions-docker/_build) and start kicking off pipelines manually for -  
+Check the [pipeline](https://azure-functions.visualstudio.com/azure-functions-docker/_build) to see if the following pipelines are in action -
 
-  * v3 [java|python|dotnet|node|powershell]
-  * v2 [java|python|dotnet|node|powershell]
+* `v3 [java|python|dotnet|node|powershell]`
+* `v2 [java|python|dotnet|node|powershell]`
 
-* The branch/tag name is `refs/tags/3.a.b`.
+* **Important Note**: If the above pipeline doesn't work as expected, Go into [pipeline](https://azure-functions.visualstudio.com/azure-functions-docker/_build) and start kicking off pipelines manually for the pipelines listed above. Remember, the branch/tag name is `refs/tags/2.x.y` and `refs/tags/3.a.b`.
 
 4. After the build completes, then run `v3 publish` and `v2 publish` pipelines. Set the `PrivateVersion` and `TargetVersion` option to be the version AzFunc Host's version, being released by that pipeline.
 
