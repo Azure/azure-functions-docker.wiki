@@ -24,7 +24,7 @@ host/3.0/buster/amd64/python/python37/python37.Dockerfile
 host/3.0/buster/amd64/python/python38/python38.Dockerfile
 ```
 
-For V3: The version should look like the following:
+For V2: The version should look like the following:
 
 ```dockerfile
 ARG HOST_VERSION=2.x.y
