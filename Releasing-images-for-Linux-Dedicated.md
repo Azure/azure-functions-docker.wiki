@@ -69,3 +69,5 @@ For pipeline `v2 publish`
 Tag: refs/tags/2.x.y
 PrivateVersion: 2.x.y
 TargetVersion: 2.x.y
+
+**5.** Once the publishing completes, validate that the image versions are available in the [public container registry](https://mcr.microsoft.com/v2/azure-functions/python/tags/list).
