@@ -3,7 +3,9 @@ Here are the steps to build and release the Linux dedicated image of Azure Funct
 1. Go to [Azure Functions Host's](https://github.com/Azure/azure-functions-host) [release page](https://github.com/Azure/azure-functions-host/releases) and note down the versions of the host release. Both v2.x.y and v3.a.b.
 
 2. Head to [Azure Functions Docker](https://github.com/Azure/azure-functions-docker) and check the versions of the Host for v2 and v3 to see the current versions deployed. If the versions are not updated, create a PR to update the version.
-See the `HOST_VERSION` properties in the following files to verify the version.
+See the `HOST_VERSION` properties in the following files to verify the version. Use the [host/update-version.sh](https://github.com/Azure/azure-functions-docker/blob/master/host/update-version.sh) script to update the host version.
+
+* Example PRs for updating the `HOST_VERSION` are, for v2 - [275](https://github.com/Azure/azure-functions-docker/pull/275) and for v3 - [276](https://github.com/Azure/azure-functions-docker/pull/276).
 
 * For V3: The version should look like the following:
 
@@ -14,15 +16,38 @@ ARG HOST_VERSION=3.a`.b`
   * files to check:
 
 ```bash
-host/3.0/buster/amd64/python/python36/python36-appservice.Dockerfile
-host/3.0/buster/amd64/python/python37/python37-appservice.Dockerfile
-host/3.0/buster/amd64/python/python38/python38-appservice.Dockerfile
-host/3.0/buster/amd64/python/python36/python36-slim.Dockerfile
-host/3.0/buster/amd64/python/python37/python37-slim.Dockerfile
-host/3.0/buster/amd64/python/python38/python38-slim.Dockerfile
-host/3.0/buster/amd64/python/python36/python36.Dockerfile
-host/3.0/buster/amd64/python/python37/python37.Dockerfile
-host/3.0/buster/amd64/python/python38/python38.Dockerfile
+3.0/bionic/arm32v7/dotnet/dotnet.Dockerfile
+3.0/buster/arm32v7/dotnet/dotnet.Dockerfile
+3.0/buster/amd64/python/python38/python38-appservice.Dockerfile
+3.0/buster/amd64/python/python38/python38.Dockerfile
+3.0/buster/amd64/python/python38/python38-slim.Dockerfile
+3.0/buster/amd64/python/python36/python36.Dockerfile
+3.0/buster/amd64/python/python36/python36-appservice.Dockerfile
+3.0/buster/amd64/python/python36/python36-slim.Dockerfile
+3.0/buster/amd64/python/python37/python37-slim.Dockerfile
+3.0/buster/amd64/python/python37/python37-appservice.Dockerfile
+3.0/buster/amd64/python/python37/python37.Dockerfile
+3.0/buster/amd64/java/java8/java8-slim.Dockerfile
+3.0/buster/amd64/java/java8/java8-appservice.Dockerfile
+3.0/buster/amd64/java/java8/java8.Dockerfile
+3.0/buster/amd64/java/java11/java11.Dockerfile
+3.0/buster/amd64/java/java11/java11-appservice.Dockerfile
+3.0/buster/amd64/java/java11/java11-slim.Dockerfile
+3.0/buster/amd64/dotnet/dotnet.Dockerfile
+3.0/buster/amd64/dotnet/dotnet-appservice.Dockerfile
+3.0/buster/amd64/dotnet/dotnet-slim.Dockerfile
+3.0/buster/amd64/powershell/powershell6-slim.Dockerfile
+3.0/buster/amd64/powershell/powershell6.Dockerfile
+3.0/buster/amd64/powershell/powershell6-appservice.Dockerfile
+3.0/buster/amd64/node/node10/node10-appservice.Dockerfile
+3.0/buster/amd64/node/node10/node10.Dockerfile
+3.0/buster/amd64/node/node10/node10-slim.Dockerfile
+3.0/buster/amd64/node/node12/node12-appservice.Dockerfile
+3.0/buster/amd64/node/node12/node12-slim.Dockerfile
+3.0/buster/amd64/node/node12/node12.Dockerfile
+3.0/nanoserver/1809/dotnet.Dockerfile
+3.0/nanoserver/1903/dotnet.Dockerfile
+3.0/nanoserver/1909/dotnet.Dockerfile
 ```
 
 * For V2: The version should look like the following:
@@ -34,15 +59,39 @@ ARG HOST_VERSION=2.x.y
   * files to check:
 
 ```bash
-host/2.0/stretch/amd64/python/python36/python36-appservice.Dockerfile
-host/2.0/stretch/amd64/python/python37/python37-appservice.Dockerfile
-host/2.0/stretch/amd64/python/python36/python36-slim.Dockerfile
-host/2.0/stretch/amd64/python/python37/python37-slim.Dockerfile
-host/2.0/stretch/amd64/python/python36/python36.Dockerfile
-host/2.0/stretch/amd64/python/python37/python37.Dockerfile
+2.0/alpine/amd64/java/java8.Dockerfile
+2.0/alpine/amd64/dotnet/dotnet.Dockerfile
+2.0/alpine/amd64/powershell/powershell6.Dockerfile
+2.0/bionic/arm32v7/dotnet/dotnet.Dockerfile
+2.0/nanoserver/1809/dotnet.Dockerfile
+2.0/nanoserver/1903/dotnet.Dockerfile
+2.0/nanoserver/1803/dotnet.Dockerfile
+2.0/stretch/arm32v7/dotnet/dotnet.Dockerfile
+2.0/stretch/amd64/python/python36/python36.Dockerfile
+2.0/stretch/amd64/python/python36/python36-appservice.Dockerfile
+2.0/stretch/amd64/python/python36/python36-slim.Dockerfile
+2.0/stretch/amd64/python/python37/python37-slim.Dockerfile
+2.0/stretch/amd64/python/python37/python37-appservice.Dockerfile
+2.0/stretch/amd64/python/python37/python37.Dockerfile
+2.0/stretch/amd64/java/java8-slim.Dockerfile
+2.0/stretch/amd64/java/java8-appservice.Dockerfile
+2.0/stretch/amd64/java/java8.Dockerfile
+2.0/stretch/amd64/dotnet/dotnet.Dockerfile
+2.0/stretch/amd64/dotnet/dotnet-appservice.Dockerfile
+2.0/stretch/amd64/dotnet/dotnet-slim.Dockerfile
+2.0/stretch/amd64/powershell/powershell6-slim.Dockerfile
+2.0/stretch/amd64/powershell/powershell6.Dockerfile
+2.0/stretch/amd64/powershell/powershell6-appservice.Dockerfile
+2.0/stretch/amd64/node/node10/node10-appservice.Dockerfile
+2.0/stretch/amd64/node/node10/node10.Dockerfile
+2.0/stretch/amd64/node/node10/node10-slim.Dockerfile
+2.0/stretch/amd64/node/node8/node8.Dockerfile
+2.0/stretch/amd64/node/node8/node8-slim.Dockerfile
+2.0/stretch/amd64/node/node8/node8-appservice.Dockerfile
+2.0/stretch/amd64/node/node12/node12-appservice.Dockerfile
+2.0/stretch/amd64/node/node12/node12-slim.Dockerfile
+2.0/stretch/amd64/node/node12/node12.Dockerfile
 ```
-
-* Example PRs for updating the `HOST_VERSION` are, for v2 - [247](https://github.com/Azure/azure-functions-docker/pull/247) and for v3 - [248](https://github.com/Azure/azure-functions-docker/pull/248).
 
 3. Once the versions have been validated, create two tags - one for v2 and one for v3 in the [Azure Functions Docker](https://github.com/Azure/azure-functions-docker) repo, on the master.
 
