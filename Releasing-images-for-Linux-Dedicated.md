@@ -117,3 +117,5 @@ Check the [pipeline](https://azure-functions.visualstudio.com/azure-functions-do
   * TargetVersion: 2.x.y
 
 5. Once the publishing completes, validate that the image versions are available in the [public container registry](https://mcr.microsoft.com/v2/azure-functions/python/tags/list).
+
+6. Send email for OGF validation.
