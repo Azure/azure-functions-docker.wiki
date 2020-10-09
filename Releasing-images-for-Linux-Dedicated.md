@@ -5,7 +5,7 @@ Here are the steps to build and release the Linux dedicated image of Azure Funct
 2. Head to [Azure Functions Docker](https://github.com/Azure/azure-functions-docker) and check the versions of the Host for v2 and v3 to see the current versions deployed. If the versions are not updated, create a PR to update the version.
 See the `HOST_VERSION` properties in the following files to verify the version. Use the [host/update-version.sh](https://github.com/Azure/azure-functions-docker/blob/master/host/update-version.sh) script to update the host version.
 
-* Example PRs for updating the `HOST_VERSION` are, for v2 - [275](https://github.com/Azure/azure-functions-docker/pull/275) and for v3 - [276](https://github.com/Azure/azure-functions-docker/pull/276).
+* Output example from the script, PRs for updating the `HOST_VERSION` are, for v2 - [275](https://github.com/Azure/azure-functions-docker/pull/275) and for v3 - [276](https://github.com/Azure/azure-functions-docker/pull/276).
 
 * For V3: The version should look like the following:
 
@@ -102,7 +102,7 @@ Check the [pipeline](https://azure-functions.visualstudio.com/azure-functions-do
 * `v3 [java|python|dotnet|node|powershell]`
 * `v2 [java|python|dotnet|node|powershell]`
 
-* **Important Note**: If the above pipeline doesn't work as expected, Go into [pipeline](https://azure-functions.visualstudio.com/azure-functions-docker/_build) and start kicking off pipelines manually for the pipelines listed above. Remember, the branch/tag name is `refs/tags/2.x.y` and `refs/tags/3.a.b`.
+* **Important Note**: If the above pipeline doesn't work as expected, Go into [pipeline](https://azure-functions.visualstudio.com/azure-functions-docker/_build) and click on each pipeline and start kicking off pipelines manually for the pipelines listed above. Remember, the branch/tag name is `refs/tags/2.x.y` and `refs/tags/3.a.b` also no need to change any variables or anything else. Note: "do not care about the nanoserver"
 
 4. After the build completes, then run `v3 publish` and `v2 publish` pipelines. Set the `PrivateVersion` and `TargetVersion` option to be the version AzFunc Host's version, being released by that pipeline.
 
