@@ -94,7 +94,7 @@ ARG HOST_VERSION=2.x.y
 2.0/stretch/amd64/node/node12/node12.Dockerfile
 ```
 
-3. Once the master branch has the change, checkout the **release/v3.x** and **release/v2.x-upgrade** branch and `git reset --hard origin/master`. This will ensure the release branches are synchronized with the master branch.
+3. Once the master branch has the change, merge the release/2.x and release/3.x branch to master to make sure all hotfixes on the release/* branches flow to master. After that checkout the **release/v3.x** and **release/v2.x-upgrade** branch and `git reset --hard origin/master`. This will ensure the release branches are synchronized with the master branch.
 
 4. Create a tag **v3.a.b** from **release/v3.x** branch. Don't need to create any tags from **release/v2.x-upgrade**.
 
