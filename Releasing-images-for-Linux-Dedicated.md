@@ -3,8 +3,8 @@ Here are the steps to build and release the Linux dedicated image of Azure Funct
 
 1. Go to [Azure Functions Host's](https://github.com/Azure/azure-functions-host) [release page](https://github.com/Azure/azure-functions-host/releases) and note down the versions of the host release, v3.a.b.
 
-2. Head to [Azure Functions Docker](https://github.com/Azure/azure-functions-docker) and check the versions of the Host for v2 and v3 to see the current versions deployed. If the versions are not updated, create a PR to update the version in the master branch.
-See the `HOST_VERSION` properties in the following files to verify the version. Use the [host/update-version.sh](https://github.com/Azure/azure-functions-docker/blob/master/host/update-version.sh) script to update the host version.
+2. Head to [Azure Functions Docker](https://github.com/Azure/azure-functions-docker) and check the versions of the Host for v2 and v3 to see the current versions deployed. If the versions are not updated, create a PR to update the version in the dev branch.
+See the `HOST_VERSION` properties in the following files to verify the version. Use the [host/update-version.sh](https://github.com/Azure/azure-functions-docker/blob/dev/host/update-version.sh) script to update the host version.
 
 * Output example from the script, PRs for updating the `HOST_VERSION` are, for v2 - [275](https://github.com/Azure/azure-functions-docker/pull/275) and for v3 - [276](https://github.com/Azure/azure-functions-docker/pull/276).
 
@@ -94,7 +94,7 @@ ARG HOST_VERSION=2.x.y
 2.0/stretch/amd64/node/node12/node12.Dockerfile
 ```
 
-3. Once the master branch has the change, merge the release/2.x and release/3.x branch to master to make sure all hotfixes on the release/* branches flow to master. After that checkout the **release/v3.x** and **release/v2.x-upgrade** branch and `git reset --hard origin/master`. This will ensure the release branches are synchronized with the master branch.
+3. Once the dev branch has the change, merge the release/2.x and release/3.x branch to dev to make sure all hotfixes on the release/* branches flow to dev. After that checkout the **release/v3.x** and **release/v2.x-upgrade** branch and `git reset --hard origin/dev`. This will ensure the release branches are synchronized with the dev branch.
 
 4. Create a tag **v3.a.b** from **release/v3.x** branch. Don't need to create any tags from **release/v2.x-upgrade**.
 
@@ -131,4 +131,4 @@ After the build completes, then run `v3 publish` and `v2 publish` pipelines. Set
 
 5. Once the publishing completes, validate that the image versions are available in the [public container registry](https://mcr.microsoft.com/v2/azure-functions/python/tags/list).
 
-6. Once the release completed, please merge release/v3.x and release/v2.x-upgrade back to master.
+6. Once the release completed, please merge release/v3.x and release/v2.x-upgrade back to dev.
