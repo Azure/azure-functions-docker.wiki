@@ -117,7 +117,7 @@ v2 upgrade python build
 v2 upgrade node build
 v2 upgrade dotnet build
 ```
-After the build completes, then run `v3 publish` and `v2 publish` pipelines. Set the `PrivateVersion` and `TargetVersion` option to be the version AzFunc Host's version, being released by that pipeline.
+After the build completes, then run `[v3 publish](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=32)` and `[v2 publish](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=31)` pipelines. Set the `PrivateVersion` and `TargetVersion` option to be the version AzFunc Host's version, being released by that pipeline.
 
 * In our case, for pipeline `v3 publish`:
   * Tag: refs/tags/3.a.b
