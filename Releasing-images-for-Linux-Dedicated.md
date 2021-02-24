@@ -132,3 +132,6 @@ After the build completes, then run [v3 publish](https://azure-functions.visuals
 5. Once the publishing completes, validate that the image versions are available in the [public container registry](https://mcr.microsoft.com/v2/azure-functions/python/tags/list).
 
 6. Once the release completed, please merge release/v3.x and release/v2.x-upgrade back to dev.
+
+# Trouble Shooting
+After creating the tag at step 3, release pipeline could fail. In this case, You can remove the tag/release from GUI, and update the commit, then delete tag on the `release/3.x` branch with `git tag -d 3.a.b` then push the tag by `git push origin 3.a.b`. You can remove the current release pipeline, and create it again.
