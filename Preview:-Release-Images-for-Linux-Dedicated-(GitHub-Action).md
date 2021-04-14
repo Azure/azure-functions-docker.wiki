@@ -39,6 +39,7 @@ For the supported labels,Please refer to the [configuration](https://github.com/
 
 # Step 3: Check if the build is completed in the following pipeline:
 For each of the builds below, check for a successful build triggered on the version tag you are releasing.
+e.g. ![image](https://user-images.githubusercontent.com/22335857/114648070-07ce0580-9c93-11eb-9a0b-e10a445cec0f.png)
 - [v3 python build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=25)
 - [v3 node build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=23)
 - [v3 java build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=22)
