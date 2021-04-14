@@ -38,6 +38,7 @@ When you create a Pull Request with label, it classified automatically on the re
 For the supported labels,Please refer to the [configuration](https://github.com/Azure/azure-functions-docker/blob/dev/.github/release-drafter.yml)  
 
 # Step 3: Check if the build is completed in the following pipeline:
+For each of the builds below, check for a successful build triggered on the version tag you are releasing.
 - [v3 python build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=25)
 - [v3 node build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=23)
 - [v3 java build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=22)
