@@ -71,5 +71,10 @@ Once the publishing completes, validate that the image versions are available in
 * [Dotnet MCR](https://mcr.microsoft.com/v2/azure-functions/dotnet/tags/list)
 * [Node MCR](https://mcr.microsoft.com/v2/azure-functions/node/tags/list)
 * [Python MCR](https://mcr.microsoft.com/v2/azure-functions/python/tags/list)
-* [Java MCR](https://mcr.microsoft.com/v2/azure-functions/java/tags/list).
-* [Powershell MCR](https://mcr.microsoft.com/v2/azure-functions/powershell/tags/list).
+* [Java MCR](https://mcr.microsoft.com/v2/azure-functions/java/tags/list)
+* [Powershell MCR](https://mcr.microsoft.com/v2/azure-functions/powershell/tags/list)
+
+# Step 6: Rollout to production
+In this step, we publish the version being released (e.g. 3.a.b) to the public image tag (e.g. 3.0).
+[Publish pipeline v3](https://azure-functions.visualstudio.com/azure-functions-docker/_release?_a=releases&view=all&definitionId=2)
+For v2 - needs clarification
