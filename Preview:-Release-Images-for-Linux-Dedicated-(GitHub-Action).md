@@ -38,7 +38,6 @@ When you create a Pull Request with label, it classified automatically on the re
 For the supported labels,Please refer to the [configuration](https://github.com/Azure/azure-functions-docker/blob/dev/.github/release-drafter.yml)  
 
 # Step 3: Check if the build is completed in the following pipeline:
-```
 [v3 python build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=25)
 [v3 node build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=23)
 [v3 java build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=22)
@@ -47,7 +46,6 @@ For the supported labels,Please refer to the [configuration](https://github.com/
 [v2 upgrade python build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=20)
 [v2 upgrade node build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=18)
 [v2 upgrade dotnet build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=16)
-```
 
 # Step 4: Publish images to MCR
 After the build completes, then run [v3 publish](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=32) and [v2 publish](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=31) pipelines. Set the `PrivateVersion` and `TargetVersion` option to be the version AzFunc Host's version, being released by that pipeline.
