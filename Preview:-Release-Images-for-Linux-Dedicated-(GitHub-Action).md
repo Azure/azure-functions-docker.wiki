@@ -1,6 +1,6 @@
 This operation requires Contributor role. 
 
-# Create a PR for updating Host Version 
+# Step 1: Create a PR for updating Host Version 
 
 This pipeline will update the host version and create a Pull Request. 
 
@@ -13,9 +13,9 @@ Click `Run workflow`. Fill the following column.
 * Target Version: `(e.g. 3.0.151471)`
 
 Click `Run workflow`
-Review the PR that is created by this pipeline and merge it. 
+Review the PR that is created by this pipeline and merge it once approved.
 
-# Release 
+# Step 2: Release tag
 
 This pipeline will merge dev into a branch then tag with the host version. then create a release. 
 
@@ -38,17 +38,19 @@ When you create a Pull Request with label, it classified automatically on the re
 ![image](https://user-images.githubusercontent.com/1390976/113971795-4f194980-97ee-11eb-8acd-fe982659b04c.png)
 For the supported labels,Please refer to the [configuration](https://github.com/Azure/azure-functions-docker/blob/dev/.github/release-drafter.yml)  
 
-# Check if the build is completed in the following pipeline:
+# Step 3: Check if the build is completed in the following pipeline:
 ```
-v3 python build
-v3 node build
-v3 java build
-v3 powershell build
-v3 dotnet build
-v2 upgrade python build
-v2 upgrade node build
-v2 upgrade dotnet build
+[v3 python build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=25)
+[v3 node build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=23)
+[v3 java build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=22)
+[v3 powershell build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=24)
+[v3 dotnet build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=21)
+[v2 upgrade python build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=20)
+[v2 upgrade node build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=18)
+[v2 upgrade dotnet build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=16)
 ```
+
+# Step 4: Publish images to MCR
 After the build completes, then run [v3 publish](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=32) and [v2 publish](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=31) pipelines. Set the `PrivateVersion` and `TargetVersion` option to be the version AzFunc Host's version, being released by that pipeline.
 
 * In our case, for pipeline `v3 publish`:
