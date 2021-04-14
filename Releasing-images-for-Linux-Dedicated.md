@@ -1,3 +1,5 @@
+These are the old manual instructions.  Please use the new automation as explained here: [Release Instructions via Github Actions](https://github.com/Azure/azure-functions-docker/wiki/Preview:-Release-Images-for-Linux-Dedicated-(GitHub-Action))
+
 Here are the steps to build and release the Linux dedicated image of Azure Functions runtime.
 **V2 images are now deprecated**
 
