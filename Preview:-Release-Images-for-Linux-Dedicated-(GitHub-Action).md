@@ -68,8 +68,8 @@ After the build completes, then run [v3 publish](https://azure-functions.visuals
 
 # Step 5: Validation
 Once the publishing completes, validate that the image versions are available in the public container registry (MCR)
-[Dotnet MCR](https://mcr.microsoft.com/v2/azure-functions/dotnet/tags/list)
-[Node MCR](https://mcr.microsoft.com/v2/azure-functions/node/tags/list)
-[Python MCR](https://mcr.microsoft.com/v2/azure-functions/python/tags/list)
-[Java MCR](https://mcr.microsoft.com/v2/azure-functions/java/tags/list).
-[Powershell MCR](https://mcr.microsoft.com/v2/azure-functions/powershell/tags/list).
+* [Dotnet MCR](https://mcr.microsoft.com/v2/azure-functions/dotnet/tags/list)
+* [Node MCR](https://mcr.microsoft.com/v2/azure-functions/node/tags/list)
+* [Python MCR](https://mcr.microsoft.com/v2/azure-functions/python/tags/list)
+* [Java MCR](https://mcr.microsoft.com/v2/azure-functions/java/tags/list).
+* [Powershell MCR](https://mcr.microsoft.com/v2/azure-functions/powershell/tags/list).
