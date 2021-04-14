@@ -62,4 +62,5 @@ After the build completes, then run [v3 publish](https://azure-functions.visuals
   * PrivateVersion: 2.x.y
   * TargetVersion: 2.x.y
 
-**Once the publishing completes, validate that the image versions are available in the [public container registry](https://mcr.microsoft.com/v2/azure-functions/python/tags/list).**
+# Step 5: Validation
+Once the publishing completes, validate that the image versions are available in the [public container registry](https://mcr.microsoft.com/v2/azure-functions/python/tags/list).
