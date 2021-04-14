@@ -50,15 +50,19 @@ e.g. ![image](https://user-images.githubusercontent.com/22335857/114648070-07ce0
 - [v2 upgrade dotnet build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=16)
 
 # Step 4: Publish images to MCR
-After the build completes, then run [v3 publish](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=32) and [v2 publish](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=31) pipelines. Set the `PrivateVersion` and `TargetVersion` option to be the version AzFunc Host's version, being released by that pipeline.
+After the build completes, then run [v3 publish](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=32) and [v2 publish](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=31) pipelines. 
+* Set `Branch/tag` to "refs/tags/<Functions-host-version>"
+* Leave `Commit` blank
+* Under `Variables` set `PrivateVersion` to "<Functions-host-version>"
+* Under `Variables` set `TargetVersion` to "<Functions-host-version>"
 
 * In our case, for pipeline `v3 publish`:
-  * Tag: refs/tags/3.a.b
+  * Branch/tag: refs/tags/3.a.b
   * PrivateVersion: 3.a.b
   * TargetVersion: 3.a.b
 
 * For pipeline `v2 publish`
-  * Tag: refs/tags/2.x.y
+  * Branch/tag: refs/tags/2.x.y
   * PrivateVersion: 2.x.y
   * TargetVersion: 2.x.y
 
