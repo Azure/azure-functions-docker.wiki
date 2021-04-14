@@ -32,8 +32,7 @@ Click Run workflow.
 After the pipeline has been finished, go to the [Release](https://github.com/Azure/azure-functions-docker/releases)
 You will find Draft Release Not is created. click `Edit` and review it. If you are ok, click `publish`.
 
-# Auto labeling 
-
+## Auto labeling
 When you create a Pull Request with label, it classified automatically on the release.
 ![image](https://user-images.githubusercontent.com/1390976/113971795-4f194980-97ee-11eb-8acd-fe982659b04c.png)
 For the supported labels,Please refer to the [configuration](https://github.com/Azure/azure-functions-docker/blob/dev/.github/release-drafter.yml)  
@@ -63,4 +62,4 @@ After the build completes, then run [v3 publish](https://azure-functions.visuals
   * PrivateVersion: 2.x.y
   * TargetVersion: 2.x.y
 
-# Once the publishing completes, validate that the image versions are available in the [public container registry](https://mcr.microsoft.com/v2/azure-functions/python/tags/list).
+**Once the publishing completes, validate that the image versions are available in the [public container registry](https://mcr.microsoft.com/v2/azure-functions/python/tags/list).**
