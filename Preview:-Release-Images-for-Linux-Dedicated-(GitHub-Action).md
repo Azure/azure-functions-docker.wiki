@@ -76,5 +76,6 @@ Once the publishing completes, validate that the image versions are available in
 
 # Step 6: Rollout to production
 In this step, we publish the version being released (e.g. 3.a.b) to the public image tag (e.g. 3.0).
-[Publish pipeline v3](https://azure-functions.visualstudio.com/azure-functions-docker/_release?_a=releases&view=all&definitionId=2)
-For v2 - needs clarification
+
+* [Publish pipeline v3](https://azure-functions.visualstudio.com/azure-functions-docker/_release?_a=releases&view=all&definitionId=2)
+* [Publish pipeline v2](https://azure-functions.visualstudio.com/azure-functions-docker/_release?definitionId=1&view=mine&_a=releases)
