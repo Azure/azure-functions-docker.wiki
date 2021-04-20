@@ -79,3 +79,6 @@ In this step, we publish the version being released (e.g. 3.a.b) to the public i
 
 * [Publish pipeline v3](https://azure-functions.visualstudio.com/azure-functions-docker/_release?_a=releases&view=all&definitionId=2)
 * [Publish pipeline v2](https://azure-functions.visualstudio.com/azure-functions-docker/_release?definitionId=1&view=mine&_a=releases)
+
+# Step 7: Release valiation/monitoring
+Use [this Kusto dashboard](https://dataexplorer.azure.com/dashboards/caaa26f9-ccd3-4836-b35d-183de027f1e8?_startTime=3hours&_endTime=now&_previousFunctionsVersion=3.0.15417.0&_currentFunctionsVersion=3.0.15571.0&_stage=2&_exceptionPrefixLength=50&_exceptionPrefix=all&_exceptionRowCount=100#67612442-b952-4870-b049-47fb4f89bac1) to monitor the health of Function apps as they start running on the version you released above.
