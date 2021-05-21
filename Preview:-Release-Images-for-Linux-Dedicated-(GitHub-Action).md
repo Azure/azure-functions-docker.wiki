@@ -50,7 +50,7 @@ e.g. ![image](https://user-images.githubusercontent.com/22335857/114648070-07ce0
 - [v2 upgrade dotnet build](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=16)
 
 # Step 4: Publish images to MCR
-After the build completes, then run [v3 publish](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=32) and [v2 publish](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=31) pipelines. 
+After the build completes, then run [v3 publish](https://azure-functions.visualstudio.com/azure-functions-docker/_build?definitionId=32) pipeline. 
 * Set `Branch/tag` to "refs/tags/<Functions-host-version>"
 * Leave `Commit` blank
 * Under `Variables` set `PrivateVersion` to "<Functions-host-version>"
@@ -60,11 +60,6 @@ After the build completes, then run [v3 publish](https://azure-functions.visuals
   * Branch/tag: refs/tags/3.a.b
   * PrivateVersion: 3.a.b
   * TargetVersion: 3.a.b
-
-* For pipeline `v2 publish`
-  * Branch/tag: refs/tags/2.x.y
-  * PrivateVersion: 2.x.y
-  * TargetVersion: 2.x.y
 
 # Step 5: Validation
 Once the publishing completes, validate that the image versions are available in the public container registry (MCR)
