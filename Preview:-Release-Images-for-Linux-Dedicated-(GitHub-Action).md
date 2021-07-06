@@ -9,8 +9,8 @@ Go to `Actions` tab, click `Host version up and create PR`.
 Click `Run workflow`. Fill the following column. 
 
 * Branch: `dev`
-* Major Version: `(e.g. 3.0)`
-* Target Version: `(e.g. 3.0.151471)`
+* Major Version: `(e.g. 3)`
+* Target Version: `(e.g. 3.1.1)`
 
 Click `Run workflow`
 Review the PR that is created by this pipeline and merge it once approved.
@@ -24,7 +24,7 @@ Go to `Actions` tab, click `Release`.
 Click `Run workflow`. Fill the following column. 
 
 * Branch: `dev`
-* Release Version: `(e.g. 3.0.151471)`
+* Release Version: `(e.g. 3.1.1)`
 * TargetBranch to tag: `(e.g. release/3.x)`
 
 Click Run workflow. 
