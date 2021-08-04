@@ -79,4 +79,15 @@ In this step, we publish the version being released (e.g. 3.a.b) to the public i
 * [Publish pipeline v2-upgrade](https://azure-functions.visualstudio.com/azure-functions-docker/_release?_a=releases&view=mine&definitionId=4)
 
 # Step 8: Release validation/monitoring
-Use [this Kusto dashboard](https://dataexplorer.azure.com/dashboards/caaa26f9-ccd3-4836-b35d-183de027f1e8?_startTime=3hours&_endTime=now&_previousFunctionsVersion=3.0.15417.0&_currentFunctionsVersion=3.0.15571.0&_stage=2&_exceptionPrefixLength=50&_exceptionPrefix=all&_exceptionRowCount=100#67612442-b952-4870-b049-47fb4f89bac1) to monitor the health of Function apps as they start running on the version you released above.
+Use [this Kusto dashboard](https://dataexplorer.azure.com/dashboards/caaa26f9-ccd3-4836-b35d-183de027f1e8?_startTime=3hours&_endTime=now&_previousFunctionsVersion=3.0.15417.0&_currentFunctionsVersion=3.0.15571.0&_stage=2&_exceptionPrefixLength=50&_exceptionPrefix=all&_exceptionRowCount=100#67612442-b952-4870-b049-47fb4f89bac1) to monitor the health of Function apps as they start running on the version you released above.   Follow the instructions below to get familiar with it.
+
+Set the appropriate time range, stage, previous and current versions you are comparing:
+
+Optional filters:
+* Exception prefix: This allows you to specify a prefix to filter the results of the crashes and exception tables by.  Find an exception prefix from the table of counts that you want to drill into and type it out here.  Note that this is a prefix and not a substring filter.
+* App Name: Filters results for just this app in the crashes and exceptions tables.  Find an app from the "Top 10 … Apps" table.
+* Percentile: Change the percentile used in relevant summary tables (Exceptions per App - Percentile)
+* Exception prefix length: This controls the width of the prefix that the Exception messages will be truncated to for summarization of counts.  The narrower the width the fewer the buckets.
+* Exceptions to show: Allows you to show more or less results in the drill down table that all exceptions ordered by time.
+
+If not clear, review the Kusto queries to get familiar with what each table means.  You are looking for significant relative differences between the new version you released and the older version.
