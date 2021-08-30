@@ -62,7 +62,7 @@ After the build completes, then run [v3 publish](https://azure-functions.visuals
 * In our case, for pipeline `v3 publish`:
   * Branch/tag: refs/tags/3.a.b
   * PrivateVersion: 3.a.b
-  * TargetVersion: 3.0
+  * TargetVersion: 3.a.b
 
 # Step 6: Validation
 Once the publishing completes, validate that the image versions are available in the public container registry (MCR)
