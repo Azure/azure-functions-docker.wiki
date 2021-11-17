@@ -4,7 +4,7 @@ Re-using the same base image has two major benefits. The most pronounced is to r
 
 Another major benefit of this approach is breaking apart multi-stage builds. This makes it easier to produce early stages as images which can allow us to cut down on image size by inspecting the Host base image file system and ensuring we are only copying over what is needed.
 
-# Using Function Images
+### Using Function Images
 
 If you would like to consume Functions images for some downstream use consider building your image from the published Function images that should be updated every two weeks by using FROM mcr.microsoft.com/azure-functions/<lang>:tag
 
@@ -12,7 +12,7 @@ If you would like to consume the Dockerfiles themselves, the generated Dockerfil
 
 If you must access the Dockerfiles directly from this repository with the absolute latest changes, please refer to the next section on how you can generate Dockerfiles. 
 
-#How to generate appservice Dockerfiles#
+### How to generate appservice Dockerfiles
 
 Generating AppService files requires a Linux shell.  This is necessary to prevent CRLF/LF related issues in the Dockerfiles. Do not try to run this script from a windows bash environment. 
 
@@ -28,7 +28,7 @@ Release mode. Used to generate release artifacts. Changes output directory to /r
 Language to generate. Currently supports all, dotnet, python, java, and node
 
 
-#Associated PRs#
+### Associated PRs
 
 https://github.com/Azure/azure-functions-docker/pull/516
 
