@@ -6,7 +6,9 @@ Another major benefit of this approach is breaking apart multi-stage builds. Thi
 
 #Using Function Images#
 If you would like to consume Functions images for some downstream use consider building your image from the published Function images that should be updated every two weeks by using FROM mcr.microsoft.com/azure-functions/<lang>:tag
+
 If you would like to consume the Dockerfiles themselves, the generated Dockerfiles are uploaded as an zipped asset on each release beginning with our next release cycle (Written 11/17/2021). 
+
 If you must access the Dockerfiles directly from this repository with the absolute latest changes, please refer to the next section on how you can generate Dockerfiles. 
 
 #How to generate appservice Dockerfiles#
@@ -24,5 +26,7 @@ Language to generate. Currently supports all, dotnet, python, java, and node
 
 #Associated PRs#
 https://github.com/Azure/azure-functions-docker/pull/516
+
 https://github.com/Azure/azure-functions-docker/pull/542
+
 https://github.com/Azure/azure-functions-docker/pull/551
