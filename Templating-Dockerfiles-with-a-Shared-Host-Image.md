@@ -4,7 +4,7 @@ Re-using the same base image has two major benefits. The most pronounced is to r
 
 Another major benefit of this approach is breaking apart multi-stage builds. This makes it easier to produce early stages as images which can allow us to cut down on image size by inspecting the Host base image file system and ensuring we are only copying over what is needed.
 
-#Using Function Images
+# Using Function Images
 
 If you would like to consume Functions images for some downstream use consider building your image from the published Function images that should be updated every two weeks by using FROM mcr.microsoft.com/azure-functions/<lang>:tag
 
