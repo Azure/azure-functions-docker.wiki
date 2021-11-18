@@ -21,6 +21,7 @@ The compilation script provides final Dockerfile images in the /out/ directory o
 `./generate-composite.sh -3 all`
 
 Options : 
+
 Flags to target version (-3 or -4)
 
 Release mode. Used to generate release artifacts. Changes output directory to /release/ (-r)
