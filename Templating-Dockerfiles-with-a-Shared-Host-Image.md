@@ -14,7 +14,7 @@ If you must access the Dockerfiles directly from this repository with the absolu
 
 ### How to generate appservice Dockerfiles
 
-Generating AppService files requires a Linux shell.  This is necessary to prevent CRLF/LF related issues in the Dockerfiles. Do not try to run this script from a windows bash environment. 
+Generating AppService files requires a Linux/Unix shell.  This is necessary to prevent CRLF/LF related issues in the Dockerfiles. Do not try to run this script from a windows bash environment. See the following for instructions on setting up WSL2 on Windows: https://docs.microsoft.com/en-us/windows/wsl/about
 
 The compilation script defaults to v3 and provides final Dockerfile images in the /out/ directory of its associated version. To generate v3 ppservice Dockerfiles for all languages, please run the following command in a Linux shell from the /host/ directory
 
