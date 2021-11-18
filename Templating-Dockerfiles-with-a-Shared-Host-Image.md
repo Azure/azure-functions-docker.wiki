@@ -8,7 +8,7 @@ Another major benefit of this approach is breaking apart multi-stage builds. Thi
 
 If you would like to consume Functions images for some downstream use consider building your image from the published Function images that should be updated every two weeks by using FROM mcr.microsoft.com/azure-functions/<lang>:tag
 
-If you would like to consume the Dockerfiles themselves, the generated Dockerfiles are uploaded as an zipped asset on each release beginning with our next release cycle (Written 11/17/2021). 
+If you would like to consume the Dockerfiles themselves, the generated Dockerfiles are uploaded as an zipped asset on each release beginning with our next release cycle (>3.4.1/>4.0.1.16815). 
 
 If you must access the Dockerfiles directly from this repository with the absolute latest changes, please refer to the next section on how you can generate Dockerfiles. 
 
@@ -16,9 +16,9 @@ If you must access the Dockerfiles directly from this repository with the absolu
 
 Generating AppService files requires a Linux/Unix shell.  This is necessary to prevent CRLF/LF related issues in the Dockerfiles. Do not try to run this script from a windows bash environment. See the following for instructions on setting up WSL2 on Windows: https://docs.microsoft.com/en-us/windows/wsl/about
 
-The compilation script defaults to v3 and provides final Dockerfile images in the /out/ directory of its associated version. To generate v3 ppservice Dockerfiles for all languages, please run the following command in a Linux shell from the /host/ directory
+The compilation script provides final Dockerfile images in the /out/ directory of its associated version. To generate v3 appservice Dockerfiles for all languages, please run the following command in a Linux shell from the /host/ directory
 
-`./generate-composite.sh all`
+`./generate-composite.sh -3 all`
 
 Options : 
 Flags to target version (-3 or -4)
