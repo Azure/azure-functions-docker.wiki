@@ -98,7 +98,7 @@ Linux amd64 Tags
 | `4-java17-core-tools`                  |  Debian 11   |
 | `4-java17-build`            | Debian 11  |
 
-### Python
+#### Python
 
 `mcr.microsoft.com/azure-functions/python`
 
@@ -214,7 +214,7 @@ Linux amd64 Tags
 | `3.0-java11-core-tools`                  |  Debian 10   |
 | `3.0-java11-build`                       |  Debian 10  |
 
-### Python
+#### Python
 
 `mcr.microsoft.com/azure-functions/python`
 
