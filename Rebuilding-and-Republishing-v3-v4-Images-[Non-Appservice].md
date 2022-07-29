@@ -1,9 +1,9 @@
 Functions Images are rebuilt and redeployed roughly two weeks after a finished release cycle.  This rebuild only effects non-appservice images; images such as dotnet:4, python:3.0-python3.6-slim, or java:4-java11-build-env.  Rebuilding these images a few weeks after they were initially built keeps us up to date on upstream dependencies that we install at build time.  Deploying the images more regularly to major version image tags allows customers to rebuild their custom images with patched dependencies.  This practice also helps keep our images compliant for customers that run dependency scans such as trivy or qualys on our images. 
 
-## Trigger
+# Trigger
 At this time, rebuild is kicked off manually in response to a recurring self service alert. 
 
-## Republish Process 
+# Republish Process 
 1. Start a republish release pipeline targetting a major version (3 ,4) 
 > * Set PreviousTagVersion to the tag you would like to rebuild (ex. 4.8.0)
 > * Set RebuildVersion to your tag with '-rebuild.<version>' appended (ex. 4.8.0-rebuild.1)
@@ -20,7 +20,7 @@ At this time, rebuild is kicked off manually in response to a recurring self ser
 
 Thank you for completing a rebuild of the existing Functions images 💯 
 
-## Images that are rebuilt
+# Images that are rebuilt
 ## V4 Images
 
 
@@ -249,5 +249,5 @@ Linux amd64 Tags
 | `3.0-slim`       |  Debian 10  |
 
 
-## Notes
+# Notes
 This pipeline also enables deployment to specific version tags (non-major versions) But, to do so the variable must be enabled on the publishing pipeline. And the Powershell Script needs to be updated to provide a targetVersion as well. 
