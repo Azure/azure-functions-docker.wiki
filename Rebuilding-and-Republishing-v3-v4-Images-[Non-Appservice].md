@@ -21,5 +21,5 @@ At this time, rebuild is kicked off manually in response to a recurring self ser
 
 Thank you for completing a rebuild of the existing Functions images 💯 
 
-### Notes
+## Notes
 This pipeline also enables deployment to specific version tags (non-major versions) But, to do so the variable must be enabled on the publishing pipeline. And the Powershell Script needs to be updated to provide a targetVersion as well. 
