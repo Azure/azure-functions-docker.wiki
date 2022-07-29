@@ -163,11 +163,6 @@ Linux arm32v7 Tags
 | `3.0-arm32v7`        |  Debian 10    |
 | `3.0-bionic-arm32v7` | Ubuntu 18.04 |
 
-Windows Server
-
-| Tags                  | OS Version          |
-|-----------------------|---------------------|
-| `3.0-nanoserver-1809` | Windows Server 1809 |
 
 #### Node
 
