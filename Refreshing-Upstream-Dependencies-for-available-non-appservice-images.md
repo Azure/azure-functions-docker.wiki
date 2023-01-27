@@ -2,7 +2,7 @@ All Azure Functions Docker Images for Linux Dedicated/Elastic Premium are built 
 
 ### Refresh images for the most recent release
 
-Using [refresh pipelines](https://github.com/Azure/azure-functions-docker/blob/dev/.github/workflows/refresh.yml), the most recent fully deployed v4 releases are refreshed about twice a month to bring in patched upstream dependencies.  Fully tested and deployed Functions images are rebuilt with fresh sources.  These images are published to the major version tag and are available as a reliably updated source for custom images. Refreshed images are pushed to tags of the following form for each language and runtime.
+Using [refresh pipelines](https://github.com/Azure/azure-functions-docker/blob/dev/.github/workflows/refresh.yml), the most recent fully deployed v4 releases are refreshed about twice a month to bring in patched upstream dependencies.  These fully tested releases are refreshed by rebuilding Functions images with fresh sources.  These images are published to the major version tag and are available as a reliably updated source for custom images. Refreshed images are pushed to tags of the following form for each language and runtime.
 
 ex. `mcr.microsoft.com/azure-functions/python:4-python3.8` 
 
