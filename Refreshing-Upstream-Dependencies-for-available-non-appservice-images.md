@@ -9,3 +9,8 @@ ex. `mcr.microsoft.com/azure-functions/python:4-python3.8`
 ### Nightly Build for Functions v4 images
 
 On a nightly basis, images are rebuilt based on the current `dev` branch of this repository.  Those images are published to all v4 tags listed in the main readme under the tag `4-nightly`.  ex. `mcr.microsoft.com/azure-functions/python:4-nightly-python3.8`.  These images will contain the freshest dependencies. But being that they are built off of the `dev` branch, the bits have not been as thoroughly tested. 
+
+#### Using Nightly Build Images for Custom Solutions
+Nightly build images can be used as a base image for customers that require the freshest dependencies. They are not recommended for most customers. Fully tested and deployed images are updated regularly using the refresh pipeline mentioned above.  Unless your use case requires a base image that is rebuilt on a nightly basis the default selection should be the major version image tag for your given runtime image.  
+
+Another example (Node 18) : `mcr.microsoft.com/azure-functions/node:4-node18` 
