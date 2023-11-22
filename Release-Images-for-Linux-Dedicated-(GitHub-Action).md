@@ -2,7 +2,7 @@ This operation requires Contributor role.
 
 # Step 1: Create a PR for updating Host Version 
 
-This pipeline will update the host version and create a Pull Request. 
+This pipeline will update the host version and create a Pull Request. If all images in a Major Version do not share hostVersion and extensionBundleVersions scripts in this action will fail.  If the intention is to update only some of the images, these checks can be safely skipped.  But, the removal of the scripts should be called out in the hotfix PR
 
 Go to `Actions` tab, click `Host version up and create PR`.  
 Click `Run workflow`. Fill the following column. 
